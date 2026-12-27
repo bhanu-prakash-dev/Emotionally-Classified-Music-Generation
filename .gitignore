@@ -1,0 +1,6 @@
+# dataset and generated arrays stay out of git
+data/
+DEAM*/
+*.zip
+*.npz
+__pycache__/
